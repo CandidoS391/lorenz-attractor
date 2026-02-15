@@ -12,15 +12,17 @@ The animation begins with a single trajectory and gradually branches into multip
 
 The Lorenz attractor is defined by the system:
 
-\[
+$$
 \dot{x} = \sigma(y - x)
-\]
-\[
+$$
+
+$$
 \dot{y} = x(\rho - z) - y
-\]
-\[
+$$
+
+$$
 \dot{z} = xy - \beta z
-\]
+$$
 
 For standard parameter values:
 
