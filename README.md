@@ -57,6 +57,7 @@ In simple terms:
 
 RK4 allows the attractor to be simulated smoothly and accurately over thousands of steps without instability.
 
+For a deeper mathematical explanation of RK4, see the [Runge-Kutta method on Wikipedia](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
 ---
 
 ## Features
