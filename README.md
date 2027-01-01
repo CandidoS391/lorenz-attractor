@@ -80,3 +80,47 @@ The code here in this repository results in this video animation. You can view i
 
 ```bash
 manim -pqh functions.py LorenzAttractor
+```
+
+## License
+
+This project uses separate licensing terms for its source code,
+mathematical documentation, and rendered media.
+
+### Source Code — MIT License
+
+All original Python source code, including the numerical
+implementation of the Lorenz system, fourth-order Runge-Kutta
+integration, and Manim scene definitions, is licensed under
+the [MIT License](LICENSE).
+
+Users are free to use, modify, and redistribute the source
+code under the terms of the MIT License.
+
+### Mathematical Documentation — CC BY 4.0
+
+All original mathematical explanations, numerical analysis
+discussions, and educational documentation are licensed under
+the [Creative Commons Attribution 4.0 International License](LICENSE-CC-BY-4.0).
+
+These materials may be shared and adapted with appropriate
+attribution, a link to the license, and an indication of
+any modifications.
+
+### Rendered Media — All Rights Reserved
+
+Copyright © 2026 Candido Manuel Seneriches IV.
+
+All original rendered animations, videos, and still frames
+published by the author, including the externally hosted
+Lorenz attractor animation, are excluded from both the MIT
+and Creative Commons licenses.
+
+Redistribution, reuploading, republication, modification,
+or commercial exploitation of these media requires prior
+written permission from the copyright holder, except where
+otherwise permitted by applicable law.
+
+Sharing links to the original published animation is welcome.
+
+For permission requests, please contact the repository owner.
