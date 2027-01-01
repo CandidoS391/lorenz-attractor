@@ -20,7 +20,7 @@ The code here in this repository results in this video animation. You can view i
 > link is welcome. Redistribution, reuploading, or republication
 > of the rendered video requires prior written permission from
 > the author, except where otherwise permitted by applicable law.
-> See [License](#license) for details.
+> See [License](#licensing) for details.
 
 ## Run Locally
 
