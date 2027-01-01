@@ -1,0 +1,54 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Candido Manuel Seneriches IV
+
+Lorenz Attractor (Manim)
+
+Repository:
+https://github.com/CandidoS391/lorenz-attractor
+
+Except where otherwise noted, the original mathematical and
+educational documentation contained in this repository is
+licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0).
+
+This license applies to:
+
+- Original mathematical explanations of the Lorenz system.
+- Written discussions of chaotic dynamics and sensitivity
+  to initial conditions.
+- Explanations of numerical integration methods, including
+  the fourth-order Runge-Kutta method (RK4).
+- Original technical documentation and educational commentary.
+
+Users may share, reproduce, distribute, and adapt these
+materials for any purpose, including commercial use, subject
+to the terms of the license.
+
+Appropriate attribution must be provided, applicable copyright
+notices must be retained, a link to the license must be
+included, and any modifications must be indicated.
+
+EXCLUSIONS
+
+The Python source code, numerical implementations, and Manim
+scene definitions are separately licensed under the MIT License.
+See the LICENSE file for details.
+
+All original rendered animations, published videos, animation
+exports, and still frames produced and published by the author,
+including those hosted externally, are expressly excluded
+from this Creative Commons license.
+
+All rights to these original rendered media are reserved.
+Redistribution, republication, reuploading, or modification
+requires prior written permission from the copyright holder,
+except where otherwise permitted by applicable law.
+
+Third-party materials remain subject to their respective
+licenses and applicable copyright protections.
+
+The complete and legally binding terms of the Creative
+Commons Attribution 4.0 International License are available at:
+
+https://creativecommons.org/licenses/by/4.0/legalcode
