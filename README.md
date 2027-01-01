@@ -1,14 +1,38 @@
 # Lorenz Attractor (Manim)
 
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/Documentation-CC%20BY%204.0-green.svg)](LICENSE-CC-BY-4.0)
+[![Media: All Rights Reserved](https://img.shields.io/badge/Media-All%20Rights%20Reserved-red.svg)](#rendered-media--all-rights-reserved)
+
 A cinematic visualization of the Lorenz attractor built using Manim.
 
 This project numerically simulates the Lorenz system of differential equations and renders multiple nearby trajectories to demonstrate sensitive dependence on initial conditions — the mathematical foundation of chaos theory.
 
 The animation begins with a single trajectory and gradually branches into multiple paths, revealing the characteristic butterfly-shaped strange attractor. The final scene transitions into a textbook-style still frame displaying the governing equations.
 
+##  View the Video
+
+The code here in this repository results in this video animation. You can view it here: 
+[View the Lorenz Animation](https://drive.google.com/file/d/1ioFUiDGxvfy3IjH2sN8kQ1bMyjeltvGz/view?usp=sharing)
+
+> [!IMPORTANT]
+> This animation is available for viewing. Sharing the original
+> link is welcome. Redistribution, reuploading, or republication
+> of the rendered video requires prior written permission from
+> the author, except where otherwise permitted by applicable law.
+> See [License](#license) for details.
+
+## Run Locally
+
+```bash
+manim -pqh functions.py LorenzAttractor
+```
+
 ---
 
-## The Lorenz System
+## Mathematical Explanations
+
+### The Lorenz System
 
 The Lorenz attractor is defined by the system:
 
@@ -34,7 +58,7 @@ the system exhibits chaotic behavior.
 
 ---
 
-## What This Visualization Demonstrates
+### What This Visualization Demonstrates
 
 - Sensitive dependence on initial conditions  
 - Divergence of nearby trajectories  
@@ -43,7 +67,7 @@ the system exhibits chaotic behavior.
 
 ---
 
-## TL;DR — What is RK4?
+### RK4 Numerical Method
 
 The Lorenz system is defined by differential equations, meaning it describes rates of change rather than explicit formulas.
 
@@ -71,18 +95,7 @@ For a deeper mathematical explanation of RK4, see the [Runge-Kutta method on Wik
 
 ---
 
-##  View the Final Product 
-
-The code here in this repository results in this video animation. You can view it here: 
-[View the Lorenz Animation](https://drive.google.com/file/d/1ioFUiDGxvfy3IjH2sN8kQ1bMyjeltvGz/view?usp=sharing)
-
-## Run Locally
-
-```bash
-manim -pqh functions.py LorenzAttractor
-```
-
-## License
+## Licensing
 
 This project uses separate licensing terms for its source code,
 mathematical documentation, and rendered media.
